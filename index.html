@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>S M Ashraful Huq | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --card-bg: #131b2e;
+      --border: #1e293b;
+      --accent: #38bdf8;
+      --accent-glow: rgba(56, 189, 248, 0.15);
+      --text: #f8fafc;
+      --text-muted: #94a3b8;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2.5rem 1.25rem;
+    }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    /* Hero Section */
+    .hero {
+      display: flex;
+      align-items: center;
+      gap: 2.5rem;
+      padding-bottom: 2.5rem;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 2.5rem;
+    }
+
+    .pfp {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: top;
+      border: 3px solid var(--accent);
+      box-shadow: 0 0 25px var(--accent-glow);
+      flex-shrink: 0;
+    }
+
+    .hero-text h1 {
+      font-size: 2.2rem;
+      font-weight: 700;
+      color: #ffffff;
+      line-height: 1.2;
+    }
+
+    .hero-text .native-name {
+      font-size: 1.1rem;
+      color: var(--text-muted);
+      margin-top: 0.2rem;
+    }
+
+    .hero-text .tagline {
+      font-size: 1rem;
+      color: var(--accent);
+      font-weight: 500;
+      margin-top: 0.5rem;
+    }
+
+    .meta-info {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-top: 1rem;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    .meta-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    /* Sections */
+    section {
+      margin-bottom: 2.5rem;
+    }
+
+    h2 {
+      font-size: 1.35rem;
+      font-weight: 600;
+      color: #ffffff;
+      margin-bottom: 1.25rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    h2::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: var(--border);
+    }
+
+    /* Card Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1rem;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent);
+    }
+
+    .card h3 {
+      font-size: 1.05rem;
+      margin-bottom: 0.25rem;
+      color: #fff;
+    }
+
+    .card .sub {
+      color: var(--accent);
+      font-size: 0.85rem;
+      margin-bottom: 0.6rem;
+      font-weight: 500;
+    }
+
+    .card p {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    /* Skills & Badges */
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .badge {
+      background: rgba(56, 189, 248, 0.08);
+      color: var(--accent);
+      border: 1px solid rgba(56, 189, 248, 0.2);
+      padding: 0.35rem 0.75rem;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      font-weight: 500;
+    }
+
+    /* Contact Links */
+    .contact-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--card-bg);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 0.6rem 1.1rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.2s ease;
+    }
+
+    .btn:hover {
+      background: var(--accent);
+      color: #0b0f17;
+      border-color: var(--accent);
+    }
+
+    @media (max-width: 640px) {
+      .hero {
+        flex-direction: column;
+        text-align: center;
+        gap: 1.5rem;
+      }
+      .meta-info {
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    
+    <!-- Hero Header -->
+    <header class="hero">
+      <img src="PFP.jpg" alt="S M Ashraful Huq" class="pfp" />
+      <div class="hero-text">
+        <h1>S M Ashraful Huq</h1>
+        <div class="native-name">এস এম আশরাফুল হক</div>
+        <div class="tagline">Turing Tech Tester</div>
+        <div class="meta-info">
+          <span class="meta-item">📍 Bangladesh</span>
+          <span class="meta-item">✉️ smashrafulhuq@outlook.com</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- About Section -->
+    <section>
+      <h2>About Me</h2>
+      <p style="color: var(--text-muted); font-size: 0.95rem;">
+        S M Ashraful Huq (alias @smashrafulhuq) is a Turing enthusiast, software craftsperson, and low-level tinkerer. Driven by first principles, he spends his cycles architecting robust systems, optimizing embedded environments, and decoding the intersections of mathematical logic, AI, and computing history. Whether debugging race conditions or parsing complex discrete structures, he operates with an unbounded stack and a high tolerance for computational challenges.
+      </p>
+    </section>
+
+    <!-- Education Section -->
+    <section>
+      <h2>Education</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Higher Secondary Certificate (HSC)</h3>
+          <div class="sub">Science • Chittagong Board (2020)</div>
+          <p>Graduated with a perfect GPA of <strong>5.00 / 5.00</strong>.</p>
+        </div>
+        <div class="card">
+          <h3>Secondary School Certificate (SSC)</h3>
+          <div class="sub">Science • Chittagong Board (2018)</div>
+          <p>Graduated with a perfect GPA of <strong>5.00 / 5.00</strong>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section>
+      <h2>Skills & Focus Areas</h2>
+      <div class="badges">
+        <span class="badge">Mathematics / Statistics / Physics</span>
+        <span class="badge">Python / C / C++</span>
+        <span class="badge">HTML5 & CSS3, PHP</span>
+        <span class="badge">DSA</span>
+        <span class="badge">Linux & Shell Scripting, Bash</span>
+        <span class="badge">Embedded Systems / Microprocessors / Microcontrollers</span>
+        <span class="badge">AI & Machine Learning</span>
+        <span class="badge">Software Testing</span>
+        <span class="badge">Open Source Contribution</span>
+        <span class="badge">Automation & Scripting</span>
+        <span class="badge">Problem Solving & Algorithm Design</span>
+        <span class="badge">Lifelong Learning</span>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section>
+      <h2>Featured Projects</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Arduino-based Tic-Tac-Toe embedded system project</h3>
+          <div class="sub">Microcontroller / Arduino</div>
+          <p>A standalone Tic-Tac-Toe game on the ATmega328P microcontroller
+
+Key Highlights:
+- Implements I2C interface for the SSD1306 OLED display using pins A4 (SDA) and A5 (SCL)
+- Matrix keypad multiplexing mapped to digital pins D2, D3, and D5–D10
+- O(1) constant-time win-condition evaluation algorithm and direct key-to-coordinate mapping
+- Static memory allocation to prevent heap fragmentation on constrained hardware.</p>
+        </div>
+        <!-- <div class="card">
+          <h3>Project Two</h3>
+          <div class="sub">Open Source / Automation</div>
+          <p>A utility tool built to simplify routine workflows and automate data operations.</p>
+        </div> -->
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section>
+      <h2>Get In Touch</h2>
+      <div class="contact-links">
+        <a href="mailto:smashrafulhuq@outlook.com" class="btn">✉️ Email Me</a>
+        <a href="https://github.com/smashrafulhuq" target="_blank" rel="noopener noreferrer" class="btn">🐙 GitHub Profile</a>
+      </div>
+    </section>
+
+  </div>
+</body>
+</html>
