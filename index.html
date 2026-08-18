@@ -276,15 +276,21 @@
       <h2>Featured Projects</h2>
       <div class="grid">
         <div class="card">
-          <h3>Arduino-based Tic-Tac-Toe embedded system project</h3>
+          <h3>Arduino Tic-Tac-Toe Embedded System</h3>
           <div class="sub">Microcontroller / Arduino</div>
-          <p>A standalone Tic-Tac-Toe game on the ATmega328P microcontroller
+          <p>A standalone Tic-Tac-Toe game implemented on the ATmega328P microcontroller.</p>
+          
+          <p style="margin-top: 0.75rem; font-weight: 600; color: #fff; font-size: 0.9rem;">Key Highlights:</p>
+          <ul style="padding-left: 1.25rem; color: var(--text-muted); font-size: 0.9rem; margin-top: 0.25rem; line-height: 1.5; margin-bottom: 1rem;">
+            <li>Implements I2C interface for the SSD1306 OLED display using pins A4 (SDA) and A5 (SCL).</li>
+            <li>Matrix keypad multiplexing mapped to digital pins D2, D3, and D5–D10.</li>
+            <li>$\mathcal{O}(1)$ constant-time win-condition evaluation algorithm and direct key-to-coordinate mapping.</li>
+            <li>Static memory allocation to prevent heap fragmentation on constrained hardware.</li>
+          </ul>
 
-Key Highlights:
-- Implements I2C interface for the SSD1306 OLED display using pins A4 (SDA) and A5 (SCL)
-- Matrix keypad multiplexing mapped to digital pins D2, D3, and D5–D10
-- O(1) constant-time win-condition evaluation algorithm and direct key-to-coordinate mapping
-- Static memory allocation to prevent heap fragmentation on constrained hardware.</p>
+          <a href="https://github.com/smashrafulhuq/TICTACTOE/blob/d6764bcec213ef5138ceec553e1bde21896f9b5f/TIC-TAC-TOE%20Project%20Report.pdf" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none; font-size: 0.9rem; font-weight: 600; display: inline-flex; align-items: center; gap: 0.25rem; transition: opacity 0.2s ease;">
+            📄 View Project Report →
+          </a>
         </div>
         <!-- <div class="card">
           <h3>Project Two</h3>
